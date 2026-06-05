@@ -1,0 +1,29 @@
+{
+  "name": "@bufferpunk/solidtypes",
+  "version": "1.0.0",
+  "description": "Typescript & Javascript types to keep your data safe",
+  "keywords": [
+    "typing",
+    "validation",
+    "safety"
+  ],
+  "homepage": "https://github.com/bufferpunk/solidtypes#readme",
+  "bugs": {
+    "url": "https://github.com/bufferpunk/solidtypes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bufferpunk/solidtypes.git"
+  },
+  "license": "MIT",
+  "author": "Buffer Punk",
+  "type": "esm",
+  "main": "main.js",
+  "scripts": {
+    "test": "node --test",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.0"
+  }
+}
