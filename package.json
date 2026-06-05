@@ -17,7 +17,7 @@
   },
   "license": "MIT",
   "author": "Buffer Punk",
-  "type": "esm",
+  "type": "module",
   "main": "main.js",
   "scripts": {
     "test": "node --test",
