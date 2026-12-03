@@ -1,4 +1,4 @@
-# @bufferpunk/solidtypes
+# @bufferpunk/classtyping
 
 > JS/TS value objects for typed input validation.
 
@@ -10,7 +10,7 @@
 ## Installation
 
 ```bash
-npm install @bufferpunk/solidtypes
+npm install @bufferpunk/classtyping
 ```
 
 ## Quick Examples
@@ -18,7 +18,7 @@ npm install @bufferpunk/solidtypes
 ### Email
 
 ```js
-import { Email } from '@bufferpunk/solidtypes';
+import { Email } from '@bufferpunk/classtyping';
 
 const e = new Email('alice@example.com');
 console.log(e.toString());      // 'alice@example.com'
@@ -36,7 +36,7 @@ console.log(Email.isValid('x@x.com')); // true
 Types are exported so you can use them in TypeScript projects. Example:
 
 ```ts
-import { Url, type UrlOptions } from '@bufferpunk/solidtypes';
+import { Url, type UrlOptions } from '@bufferpunk/classtyping';
 
 const opts: UrlOptions = { protocols: ['https:'], requirePath: true };
 if (Url.isValid('https://example.com/a', opts)) {
